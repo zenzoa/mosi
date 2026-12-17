@@ -2,6 +2,8 @@
 
 A tiny game engine that lets you make tiny game worlds.
 
+**UPDATE 16 DEC 2026: Now hosted at [https://codeberg.org/sgthebee/mosi](https://codeberg.org/sgthebee/mosi)**
+
 ## Documentation
 - [wiki](https://github.com/zenzoa/mosi/wiki)
 
